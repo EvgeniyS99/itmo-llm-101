@@ -16,7 +16,7 @@ After this lecture, participants will be able to:
 
 - [Presentation: Introduction to LangGraph](langgraph_introduction.pdf)
 - [Seminar 4: LangGraph](seminar_4_langgraph.ipynb)
-- [Seminar 5: Gradio](seminar_5_graido.ipynb)
+- [Seminar 5: Gradio](seminar_5_gradio.ipynb)
 - [Homework](hw_3.ipynb)
 
 The LangGraph seminar loads `BASE_URL`, `MODEL_NAME`, and `API_KEY` from a local `.env` file.
