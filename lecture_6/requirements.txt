@@ -1,10 +1,9 @@
-jupyterlab
-python-dotenv
 markitdown[pdf]
 langchain-core
 langchain-openai
 langchain-text-splitters
-langchain-postgres
 sentence-transformers
-numpy
-psycopg[binary]
+
+# Optional: PostgreSQL + pgvector
+# langchain-postgres
+# psycopg[binary]
