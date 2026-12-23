@@ -19,7 +19,7 @@ It is intended for learners who want not only to use LLM tools, but also to unde
 - asynchronous FastAPI backends and multi-user applications;
 - user interfaces built with Gradio and Jinja templates;
 - observability, tracing, and debugging with Langfuse;
-- retrieval-augmented generation (RAG).
+- retrieval-augmented generation (RAG) and evaluation of LLM systems.
 
 ## Learning Outcomes
 
@@ -27,7 +27,7 @@ By the end of the course, participants will be able to:
 
 - explain how GPT-like models perform autoregressive transformer inference;
 - reason about KV-cache usage, batching, quantization, and inference trade-offs;
-- evaluate LLM services using latency, throughput, quality, memory, and cost metrics;
+- evaluate LLM services at the component and end-to-end levels, including system performance and task quality;
 - serve local and open-source models with vLLM, TGI, and Ollama;
 - build structured LLM workflows with LangChain and LangGraph;
 - implement tool calling, structured output, streaming, persistence, and human-in-the-loop interactions;
@@ -44,7 +44,7 @@ By the end of the course, participants will be able to:
 | 3 | LangChain fundamentals and tool calling | [Open lecture](lecture_3/) |
 | 4 | Stateful applications with LangGraph | [Open lecture](lecture_4/) |
 | 5 | FastAPI, Gradio, and best practices | [Open lecture](lecture_5/) |
-| 6 | Retrieval-augmented generation (RAG) | [Open lecture](lecture_6/) |
+| 6 | RAG and LLM system evaluation | [Open lecture](lecture_6/) |
 
 Each lecture directory contains a short overview, presentation slides, and the available seminar and homework materials.
 

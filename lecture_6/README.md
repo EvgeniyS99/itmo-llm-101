@@ -1,8 +1,20 @@
-# Lecture 6: Retrieval-Augmented Generation (RAG)
+# Lecture 6: RAG and LLM System Evaluation
+
+This lecture covers the architecture of retrieval-augmented generation (RAG) systems, including document ingestion, chunking, embeddings, vector stores, dense and sparse retrieval, hybrid search, and response generation. It also covers advanced RAG techniques and the evaluation of LLM systems: component-level and end-to-end evaluation, offline and online evaluation, retrieval and generation metrics, deterministic evaluation, LLM-as-a-judge, and benchmark-based experimentation.
+
+## Learning Outcomes
+
+After this lecture, participants will be able to:
+
+- design a RAG pipeline from document ingestion and indexing to retrieval and generation;
+- compare dense, sparse, and hybrid retrieval, embedding models, vector stores, and approximate nearest-neighbor indexes;
+- explain advanced RAG techniques such as query transformation, reranking, and chunk deduplication;
+- evaluate retrieval quality, generation quality, and end-to-end task performance;
+- design offline benchmarks and online evaluation workflows using deterministic checks, LLM-as-a-judge, and user feedback.
 
 ## Materials
 
-- [Presentation: RAG, part 1](rag_part_1.pdf)
+- [Presentation: RAG, part 1](rag_part_1.pdf) — RAG fundamentals; the evaluation and advanced RAG slides are not included in this part.
 - [Seminar notebook](seminar_6.ipynb)
 
 ## Seminar setup
