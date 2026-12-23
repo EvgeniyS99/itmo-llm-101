@@ -15,6 +15,7 @@ After this lecture, participants will be able to:
 ## Materials
 
 - [Presentation: Introduction to LangGraph](langgraph_introduction.pdf)
+- [Presentation: Gradio](gradio_part.pdf)
 - [Seminar 4: LangGraph](seminar_4_langgraph.ipynb)
 - [Seminar 5: Gradio](seminar_5_gradio.ipynb)
 - [Homework](hw_3.ipynb)

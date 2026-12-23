@@ -1,10 +1,10 @@
-# Lectures 5–6: FastAPI and Gradio
+# Lecture 5: FastAPI, Gradio, and Best Practices
 
-These lectures cover application interfaces and deployment for LLM systems with FastAPI and Gradio. The final homework combines LangChain, LangGraph, model serving, streaming, persistence, and user-facing interaction in a complete project.
+This lecture covers application interfaces and deployment for LLM systems with FastAPI and Gradio. The final homework combines LangChain, LangGraph, model serving, streaming, persistence, and user-facing interaction in a complete project.
 
 ## Learning Outcomes
 
-After these lectures, participants will be able to:
+After this lecture, participants will be able to:
 
 - design an asynchronous FastAPI backend for an LLM application;
 - support multiple users and persistent conversation state;

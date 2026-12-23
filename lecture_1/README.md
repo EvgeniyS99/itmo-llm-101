@@ -13,4 +13,6 @@ After this lecture, participants will be able to:
 
 ## Materials
 
-- [Presentation: LLM Introduction](llm_introduction.pdf)
+- [Presentation: Transformer architecture (parts 1–2)](transformer_part_1_2.pdf)
+- [Presentation: Tokenization and GPT](tokenization_and_gpt.pdf)
+- [Presentation: Reasoning, MoE, and domain-specific LLMs](reasoning_moe_and_domain_llm.pdf)

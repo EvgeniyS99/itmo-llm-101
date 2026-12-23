@@ -2,7 +2,7 @@
 
 **Designed and authored by [EvgeniyS99](https://github.com/EvgeniyS99).**
 
-Course materials for **ITMO LLM 101 — Fall 2025**. This advanced practical course covers the engineering of LLM-powered services, from transformer inference and local model serving to stateful applications built with LangChain, LangGraph, FastAPI, and Gradio.
+Course materials for **ITMO LLM 101 — Fall 2026**. This advanced practical course covers the engineering of LLM-powered services, from transformer inference and local model serving to stateful applications built with LangChain, LangGraph, FastAPI, and Gradio.
 
 ## Target Audience
 
@@ -18,7 +18,8 @@ It is intended for learners who want not only to use LLM tools, but also to unde
 - LangChain, LangGraph, tool calling, and structured output;
 - asynchronous FastAPI backends and multi-user applications;
 - user interfaces built with Gradio and Jinja templates;
-- observability, tracing, and debugging with Langfuse.
+- observability, tracing, and debugging with Langfuse;
+- retrieval-augmented generation (RAG).
 
 ## Learning Outcomes
 
@@ -42,7 +43,8 @@ By the end of the course, participants will be able to:
 | 2 | LLM serving and quantization | [Open lecture](lecture_2/) |
 | 3 | LangChain fundamentals and tool calling | [Open lecture](lecture_3/) |
 | 4 | Stateful applications with LangGraph | [Open lecture](lecture_4/) |
-| 5–6 | FastAPI, Gradio, and the final project | [Open lecture](lecture_5-6/) |
+| 5 | FastAPI, Gradio, and best practices | [Open lecture](lecture_5/) |
+| 6 | Retrieval-augmented generation (RAG) | [Open lecture](lecture_6/) |
 
 Each lecture directory contains a short overview, presentation slides, and the available seminar and homework materials.
 
@@ -68,6 +70,7 @@ Some exercises require additional system-level tools or services, including Olla
 ├── lecture_2/
 ├── lecture_3/
 ├── lecture_4/
-├── lecture_5-6/
+├── lecture_5/
+├── lecture_6/
 └── requirements.txt
 ```

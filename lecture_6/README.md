@@ -1,4 +1,11 @@
-# Seminar 6 — RAG
+# Lecture 6: Retrieval-Augmented Generation (RAG)
+
+## Materials
+
+- [Presentation: RAG, part 1](rag_part_1.pdf)
+- [Seminar notebook](seminar_6.ipynb)
+
+## Seminar setup
 
 1. Install `python -m pip install -r requirements.txt` in a virtual environment.
 2. Open `seminar_6.ipynb` from this directory and configure `ChatOpenAI` in the notebook.
