@@ -1,22 +1,20 @@
 # Lecture 5: FastAPI, Gradio, and Best Practices
 
-This lecture covers application interfaces and deployment for LLM systems with FastAPI and Gradio. The final homework combines LangChain, LangGraph, model serving, streaming, persistence, and user-facing interaction in a complete project.
+This lecture covers FastAPI best practices and practical frontend and user interface development for ML engineers. It also introduces general software and ML engineering best practices for building effective, standalone LLM applications. The lecture uses the [Math Tutor project](https://github.com/EvgeniyS99/math_tutor) as a reference implementation.
 
 ## Learning Outcomes
 
 After this lecture, participants will be able to:
 
-- design an asynchronous FastAPI backend for an LLM application;
-- support multiple users and persistent conversation state;
-- build user-facing interfaces with Gradio and Jinja templates;
-- connect an application to locally served or OpenAI-compatible models;
-- trace graph, chain, tool, and model execution with Langfuse;
-- debug and maintain an end-to-end LLM service.
-
-The final assignment references a separate capstone application repository. The application is maintained independently and is not included in this repository.
+- build user interfaces with Gradio, including session state, callbacks, and streaming;
+- design asynchronous FastAPI backends with request validation, routing, streaming, lifespan management, and application configuration;
+- design and structure standalone LLM applications with a clear separation of frontend, API, core logic, and infrastructure;
+- apply best practices for error handling, logging, concurrency, resource management, and dependency management;
+- improve engineering quality through testing, containerization, CI/CD, security, and production monitoring;
+- select an LLM configuration based on quality, latency, and cost requirements.
 
 ## Materials
 
-- [Presentation: FastAPI and Gradio](fastapi_gradio.pdf)
+- [Presentation: Gradio, FastAPI, and Best Practices](gradio_%26_fastapi_%26_bestpractices.pdf)
 - [Seminar notebook](seminar_5.ipynb)
-- [Homework](hw_4.ipynb)
+- [Reference project: Math Tutor](https://github.com/EvgeniyS99/math_tutor)

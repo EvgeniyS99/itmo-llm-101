@@ -16,6 +16,7 @@ After this lecture, participants will be able to:
 
 - [Presentation: RAG, part 1](rag_part_1.pdf) — RAG fundamentals; the evaluation and advanced RAG slides are not included in this part.
 - [Seminar notebook](seminar_6.ipynb)
+- [Final project: Financial Research Agent](FINAL_PROJECT.md)
 
 ## Seminar setup
 
