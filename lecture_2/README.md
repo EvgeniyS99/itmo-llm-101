@@ -14,7 +14,8 @@ After this lecture, participants will be able to:
 
 ## Materials
 
-- [Presentation: LLM Serving](llm_serving.pdf)
+- [Presentation: LLM serving and inference optimization, part 1](llm_serving_optimizations_part_1.pdf)
+- [Presentation: LLM serving and inference optimization, part 2](llm_serving_optimizations_part_2.pdf)
 - [Seminar notebook](seminar_2.ipynb)
 - [Homework](hw_1.ipynb)
 - [Math benchmark dataset](ege_math_2025_2026.csv)
