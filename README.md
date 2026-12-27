@@ -1,8 +1,10 @@
 # ITMO LLM 101
 
+**AI Engineering: Building LLM-Powered Systems**
+
 **Designed and authored by [EvgeniyS99](https://github.com/EvgeniyS99).**
 
-Course materials for **ITMO LLM 101 — Fall 2026**. This advanced practical course covers the engineering of LLM-powered services, from transformer inference and local model serving to stateful applications built with LangChain, LangGraph, FastAPI, and Gradio.
+Course materials for **ITMO LLM 101 — Fall 2026**. This advanced practical course covers the engineering of LLM-powered services, from transformer inference and model serving to stateful LLM applications, including LangChain, LangGraph, FastAPI, and modern approaches to frontend development.
 
 ## Target Audience
 
@@ -12,14 +14,14 @@ It is intended for learners who want not only to use LLM tools, but also to unde
 
 ## Key Topics
 
-- GPT-like model architecture and transformer inference;
-- KV cache, batching, quantization, latency, throughput, and cost;
-- vLLM, TGI, Ollama, and different approaches to LLM serving;
-- LangChain, LangGraph, tool calling, and structured output;
-- asynchronous FastAPI backends and multi-user applications;
-- user interfaces built with Gradio and Jinja templates;
-- observability, tracing, and debugging with Langfuse;
-- retrieval-augmented generation (RAG) and evaluation of LLM systems.
+- transformer architecture and inference optimization, including KV cache, batching, and quantization;
+- local and hosted LLM serving with vLLM and Ollama;
+- agentic workflows and application development with LangChain and LangGraph;
+- FastAPI backends and modern approaches to frontend development;
+- retrieval-augmented generation (RAG) and advanced retrieval techniques;
+- evaluation and observability of LLM systems;
+- ML system design and practical software and ML engineering best practices;
+- guardrails and AI security.
 
 ## Learning Outcomes
 
@@ -28,7 +30,7 @@ By the end of the course, participants will be able to:
 - explain how GPT-like models perform autoregressive transformer inference;
 - reason about KV-cache usage, batching, quantization, and inference trade-offs;
 - evaluate LLM services at the component and end-to-end levels, including system performance and task quality;
-- serve local and open-source models with vLLM, TGI, and Ollama;
+- serve LLMs locally and in hosted environments with vLLM and Ollama;
 - build structured LLM workflows with LangChain and LangGraph;
 - implement tool calling, structured output, streaming, persistence, and human-in-the-loop interactions;
 - design asynchronous, multi-user LLM backends with FastAPI;
