@@ -1,5 +1,7 @@
 # ITMO LLM 101
 
+**AI Engineering: Building LLM-Powered Systems**
+
 **Designed and authored by [EvgeniyS99](https://github.com/EvgeniyS99).**
 
 Course materials for **ITMO LLM 101 — Fall 2026**. This advanced practical course covers the engineering of LLM-powered services, from transformer inference and model serving to stateful LLM applications, including LangChain, LangGraph, FastAPI, and modern approaches to frontend development.
