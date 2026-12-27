@@ -14,7 +14,8 @@ After this lecture, participants will be able to:
 
 ## Materials
 
-- [Presentation: RAG, part 1](rag_part_1.pdf) — RAG fundamentals; the evaluation and advanced RAG slides are not included in this part.
+- [Presentation: RAG, Part 1](rag_part_1.pdf) — RAG fundamentals.
+- [Presentation: RAG, Part 2](rag_part_2.pdf) — LLM system evaluation, advanced RAG, and agentic search.
 - [Seminar notebook](seminar_6.ipynb)
 - [Final project: Financial Research Agent](FINAL_PROJECT.md)
 
